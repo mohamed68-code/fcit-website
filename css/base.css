@@ -1,7 +1,7 @@
 /* ==========================================================================
    Faculty of Computers & Information Technology — shared design system
    Hand-written CSS: custom properties, logical properties, Flexbox +
-   Grid, and a light/dark theme.
+   Grid, and one fixed light theme.
    ========================================================================== */
 
 /* 1. Design tokens ------------------------------------------------------- */
@@ -30,20 +30,6 @@
   --shadow-lg: 0 30px 70px rgba(11, 19, 48, .16);
 
   --ease: cubic-bezier(.22, .68, .32, 1);
-}
-
-html:has(#theme-toggle:checked) {
-  --bg: #060a16;
-  --surface: #0e1526;
-  --surface-2: #161f36;
-  --ink: #eef2ff;
-  --muted: #98a4c2;
-  --line: #1d2740;
-  --accent: #6b8bff;
-  --accent-soft: rgba(107, 139, 255, .14);
-  --shadow-sm: 0 4px 14px rgba(0, 0, 0, .4);
-  --shadow: 0 16px 40px rgba(0, 0, 0, .5);
-  --shadow-lg: 0 34px 80px rgba(0, 0, 0, .6);
 }
 
 /* 2. Reset --------------------------------------------------------------- */
@@ -207,12 +193,9 @@ h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; letter-spacing: -.02em; }
 
 .nav-toggle { display: none; }
 
-/* CSS-only controls: a hidden checkbox plus its label, no JavaScript */
+/* CSS-only mobile menu: a hidden checkbox plus its label, no JavaScript */
 .toggle-input { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
-.theme-toggle, .nav-toggle { cursor: pointer; }
-.theme-toggle .icon-moon { display: none; }
-html:has(#theme-toggle:checked) .theme-toggle .icon-sun { display: none; }
-html:has(#theme-toggle:checked) .theme-toggle .icon-moon { display: block; }
+.nav-toggle { cursor: pointer; }
 .toggle-input:focus-visible + .icon-btn { outline: 3px solid var(--accent); outline-offset: 3px; }
 
 /* 6. Footer -------------------------------------------------------------- */
@@ -222,7 +205,6 @@ html:has(#theme-toggle:checked) .theme-toggle .icon-moon { display: block; }
   padding-block: 56px 28px;
   margin-top: 0;
 }
-html:has(#theme-toggle:checked) .site-footer { background: #04070f; border-top: 1px solid var(--line); }
 
 .footer-grid {
   display: grid;

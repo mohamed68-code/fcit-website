@@ -29,9 +29,7 @@
 .chip { font-size: .74rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
 .chip--core { background: var(--accent-soft); color: var(--accent); }
 .chip--elec { background: rgba(242, 169, 59, .16); color: #b8761a; }
-html:has(#theme-toggle:checked) .chip--elec { color: var(--gold); }
 .chip--lab { background: rgba(34, 197, 94, .14); color: #16803c; }
-html:has(#theme-toggle:checked) .chip--lab { color: #4ade80; }
 
 /* Small tables */
 .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
