@@ -1,12 +1,11 @@
 /* ==========================================================================
    Faculty of Computers & Information Technology — shared design system
-   Hand-written CSS: custom properties, logical properties (RTL-safe),
-   Flexbox + Grid, and a light/dark theme.
+   Hand-written CSS: custom properties, logical properties, Flexbox +
+   Grid, and a light/dark theme.
    ========================================================================== */
 
 /* 1. Design tokens ------------------------------------------------------- */
 :root {
-  --font-ar: "Tajawal", "Segoe UI", Tahoma, sans-serif;
   --font-en: "Manrope", "Segoe UI", system-ui, sans-serif;
 
   --navy: #0a1230;
@@ -33,7 +32,7 @@
   --ease: cubic-bezier(.22, .68, .32, 1);
 }
 
-[data-theme="dark"] {
+html:has(#theme-toggle:checked) {
   --bg: #060a16;
   --surface: #0e1526;
   --surface-2: #161f36;
@@ -54,24 +53,21 @@
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 
 body {
-  font-family: var(--font-ar);
+  font-family: var(--font-en);
   background: var(--bg);
   color: var(--ink);
-  line-height: 1.7;
+  line-height: 1.65;
   font-size: 1rem;
   -webkit-font-smoothing: antialiased;
   transition: background-color .35s var(--ease), color .35s var(--ease);
 }
-
-html[dir="ltr"] body { font-family: var(--font-en); line-height: 1.65; }
 
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; }
 ul, ol { list-style: none; padding: 0; }
 
-h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; letter-spacing: 0; }
-html[dir="ltr"] h1, html[dir="ltr"] h2, html[dir="ltr"] h3 { letter-spacing: -.02em; }
+h1, h2, h3, h4 { line-height: 1.25; font-weight: 700; letter-spacing: -.02em; }
 
 :focus-visible {
   outline: 3px solid var(--accent);
@@ -107,7 +103,6 @@ html[dir="ltr"] h1, html[dir="ltr"] h2, html[dir="ltr"] h3 { letter-spacing: -.0
   color: var(--accent);
   margin-bottom: 14px;
 }
-html[dir="rtl"] .eyebrow { letter-spacing: 0; }
 .eyebrow::before {
   content: "";
   width: 22px; height: 2px;
@@ -161,11 +156,6 @@ html[dir="rtl"] .eyebrow { letter-spacing: 0; }
   border-bottom: 1px solid transparent;
   transition: border-color .3s, box-shadow .3s, background-color .3s;
 }
-.site-header.is-stuck {
-  border-bottom-color: var(--line);
-  box-shadow: 0 8px 24px rgba(11, 19, 48, .07);
-}
-
 .header-inner {
   display: flex;
   align-items: center;
@@ -215,20 +205,15 @@ html[dir="rtl"] .eyebrow { letter-spacing: 0; }
 .icon-btn:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
 .icon-btn svg { width: 19px; height: 19px; }
 
-.lang-btn {
-  height: 42px;
-  padding-inline: 14px;
-  border-radius: 12px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-  font-weight: 700;
-  font-size: .85rem;
-  cursor: pointer;
-  transition: border-color .2s, color .2s;
-}
-.lang-btn:hover { border-color: var(--accent); color: var(--accent); }
-
 .nav-toggle { display: none; }
+
+/* CSS-only controls: a hidden checkbox plus its label, no JavaScript */
+.toggle-input { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.theme-toggle, .nav-toggle { cursor: pointer; }
+.theme-toggle .icon-moon { display: none; }
+html:has(#theme-toggle:checked) .theme-toggle .icon-sun { display: none; }
+html:has(#theme-toggle:checked) .theme-toggle .icon-moon { display: block; }
+.toggle-input:focus-visible + .icon-btn { outline: 3px solid var(--accent); outline-offset: 3px; }
 
 /* 6. Footer -------------------------------------------------------------- */
 .site-footer {
@@ -237,7 +222,7 @@ html[dir="rtl"] .eyebrow { letter-spacing: 0; }
   padding-block: 56px 28px;
   margin-top: 0;
 }
-[data-theme="dark"] .site-footer { background: #04070f; border-top: 1px solid var(--line); }
+html:has(#theme-toggle:checked) .site-footer { background: #04070f; border-top: 1px solid var(--line); }
 
 .footer-grid {
   display: grid;
@@ -381,8 +366,11 @@ table.data code {
 
 
 /* 9. Reveal on scroll ---------------------------------------------------- */
-.reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
-.reveal.is-in { opacity: 1; transform: none; }
+.reveal { animation: rise .7s var(--ease) backwards; }
+@keyframes rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+.grid > :nth-child(2) { animation-delay: .09s; }
+.grid > :nth-child(3) { animation-delay: .18s; }
+.grid > :nth-child(4) { animation-delay: .27s; }
 
 /* 10. Utilities ---------------------------------------------------------- */
 .sr-only {
@@ -408,7 +396,7 @@ table.data code {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }
-  .reveal { opacity: 1; transform: none; }
+  .reveal { animation: none; }
 }
 
 /* 11. Shared responsive rules ------------------------------------------- */
@@ -437,7 +425,7 @@ table.data code {
     transform: translateY(-8px);
     transition: opacity .22s var(--ease), transform .22s var(--ease), visibility .22s;
   }
-  .nav.is-open { opacity: 1; visibility: visible; transform: none; }
+  .header-inner:has(#nav-toggle:checked) .nav { opacity: 1; visibility: visible; transform: none; }
   .nav a { padding: 12px 14px; border-radius: 10px; font-size: 1rem; }
   .brand__sub { display: none; }
   .scroll-hint { display: block; }
@@ -452,7 +440,7 @@ table.data code {
 }
 
 @media print {
-  .reveal { opacity: 1 !important; transform: none !important; }
+  .reveal { animation: none; }
   .site-header, .header-tools, .cta .btn { display: none; }
   .table-wrap { box-shadow: none; }
 }

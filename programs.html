@@ -1,53 +1,54 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-theme="light">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>البرامج والخطط الدراسية — كلية الحاسبات وتكنولوجيا المعلومات</title>
-<meta name="description" data-en="Faculty of Computing and Information Technology website — Sinai University, Arish. A web technology course project.">
+<title>Programs &amp; Study Plans — Faculty of Computing &amp; IT</title>
+<meta name="description" content="Faculty of Computing and Information Technology website — Sinai University, Arish. A web technology course project.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/programs.css">
-<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
-<body data-title-ar="البرامج والخطط الدراسية — كلية الحاسبات وتكنولوجيا المعلومات" data-title-en="Programs &amp; Study Plans — Faculty of Computing &amp; IT">
-<a class="skip-link" href="#main" data-en="Skip to content">تخطَّ إلى المحتوى</a>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="index.html" aria-label="FCIT — الصفحة الرئيسية">
+    <a class="brand" href="index.html" aria-label="FCIT — Home">
       <span class="brand__mark">
         <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M8 7 4 12l4 5"/><path d="m16 7 4 5-4 5"/><path d="M13.5 4 10.5 20"/>
         </svg>
       </span>
       <span class="brand__text">
-        <span class="brand__name" data-en="Faculty of Computing &amp; IT">كلية الحاسبات وتكنولوجيا المعلومات</span>
-        <span class="brand__sub" data-en="Sinai University — Arish">جامعة سيناء — فرع العريش</span>
+        <span class="brand__name">Faculty of Computing &amp; IT</span>
+        <span class="brand__sub">Sinai University — Arish</span>
       </span>
     </a>
 
-    <nav class="nav" id="main-nav" aria-label="التنقل الرئيسي" data-en-aria-label="Main navigation">
-        <a href="index.html" data-en="Home">الرئيسية</a>
-        <a href="programs.html" class="is-active" aria-current="page" data-en="Programs &amp; Plans">البرامج والخطط</a>
-        <a href="faculty.html" data-en="Faculty &amp; Contact">هيئة التدريس والتواصل</a>
+    <nav class="nav" id="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="programs.html" class="is-active" aria-current="page">Programs &amp; Plans</a>
+        <a href="faculty.html">Faculty &amp; Contact</a>
     </nav>
 
     <div class="header-tools">
-      <button class="lang-btn" type="button" data-lang-toggle aria-label="Switch to English">EN</button>
-      <button class="icon-btn" type="button" data-theme-toggle
-              data-label-dark="الوضع الليلي" data-label-light="الوضع النهاري"
-              aria-label="الوضع الليلي" aria-pressed="false">
+      <input class="toggle-input" type="checkbox" id="theme-toggle" aria-label="Dark mode">
+      <label class="icon-btn theme-toggle" for="theme-toggle" title="Switch between light and dark">
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
           <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/>
         </svg>
-      </button>
-      <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="main-nav" data-en-aria-label="Menu">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+        </svg>
+      </label>
+      <input class="toggle-input" type="checkbox" id="nav-toggle" aria-label="Menu">
+      <label class="icon-btn nav-toggle" for="nav-toggle">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
           <path d="M4 7h16M4 12h16M4 17h16"/>
         </svg>
-      </button>
+      </label>
     </div>
   </div>
 </header>
@@ -56,13 +57,13 @@
 
   <section class="page-hero">
     <div class="container page-hero__inner">
-      <nav class="crumbs" aria-label="مسار التصفح" data-en-aria-label="Breadcrumb">
-        <a href="index.html" data-en="Home">الرئيسية</a>
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
         <span aria-hidden="true">/</span>
-        <span aria-current="page" data-en="Programs &amp; Plans">البرامج والخطط</span>
+        <span aria-current="page">Programs &amp; Plans</span>
       </nav>
-      <h1 data-en="Programs &amp; study plans">البرامج والخطط الدراسية</h1>
-      <p data-en="Four programs, a full study plan with credit hours for each, and the semester exam timetable — every table on one page.">أربع برامج، وخطة دراسية كاملة لكل برنامج بالساعات المعتمدة، وجدول امتحانات الفصل. كل الجداول تحت بعض في صفحة واحدة.</p>
+      <h1>Programs &amp; study plans</h1>
+      <p>Four programs, a full study plan with credit hours for each, and the semester exam timetable — every table on one page.</p>
     </div>
   </section>
 
@@ -70,39 +71,39 @@
     <div class="container">
       <div class="grid program-cards">
 
-        <article class="program-card reveal" data-delay="0">
-          <h3 data-en="Computer Science">علوم الحاسب</h3>
-          <p data-en="BSc in Computer Science">بكالوريوس علوم الحاسب</p>
+        <article class="program-card reveal">
+          <h3>Computer Science</h3>
+          <p>BSc in Computer Science</p>
           <div class="program-card__meta">
-            <span><b data-en="4">٤</b> <span data-en="years">سنوات</span></span>
-            <span><b data-en="132">١٣٢</b> <span data-en="credit hours">ساعة معتمدة</span></span>
+            <span><b>4</b> <span>years</span></span>
+            <span><b>132</b> <span>credit hours</span></span>
           </div>
         </article>
 
-        <article class="program-card reveal" data-delay="60">
-          <h3 data-en="Software Engineering">هندسة البرمجيات</h3>
-          <p data-en="BSc in Software Engineering">بكالوريوس هندسة البرمجيات</p>
+        <article class="program-card reveal">
+          <h3>Software Engineering</h3>
+          <p>BSc in Software Engineering</p>
           <div class="program-card__meta">
-            <span><b data-en="4">٤</b> <span data-en="years">سنوات</span></span>
-            <span><b data-en="136">١٣٦</b> <span data-en="credit hours">ساعة معتمدة</span></span>
+            <span><b>4</b> <span>years</span></span>
+            <span><b>136</b> <span>credit hours</span></span>
           </div>
         </article>
 
-        <article class="program-card reveal" data-delay="120">
-          <h3 data-en="Information Systems">نظم المعلومات</h3>
-          <p data-en="BSc in Information Systems">بكالوريوس نظم المعلومات</p>
+        <article class="program-card reveal">
+          <h3>Information Systems</h3>
+          <p>BSc in Information Systems</p>
           <div class="program-card__meta">
-            <span><b data-en="4">٤</b> <span data-en="years">سنوات</span></span>
-            <span><b data-en="132">١٣٢</b> <span data-en="credit hours">ساعة معتمدة</span></span>
+            <span><b>4</b> <span>years</span></span>
+            <span><b>132</b> <span>credit hours</span></span>
           </div>
         </article>
 
-        <article class="program-card reveal" data-delay="180">
-          <h3 data-en="Cybersecurity">الأمن السيبراني</h3>
-          <p data-en="BSc in Cybersecurity">بكالوريوس الأمن السيبراني</p>
+        <article class="program-card reveal">
+          <h3>Cybersecurity</h3>
+          <p>BSc in Cybersecurity</p>
           <div class="program-card__meta">
-            <span><b data-en="4">٤</b> <span data-en="years">سنوات</span></span>
-            <span><b data-en="138">١٣٨</b> <span data-en="credit hours">ساعة معتمدة</span></span>
+            <span><b>4</b> <span>years</span></span>
+            <span><b>138</b> <span>credit hours</span></span>
           </div>
         </article>
       </div>
@@ -115,221 +116,221 @@
       <div class="plan-block">
         <div class="plan-block__head reveal">
           <div>
-            <span class="eyebrow" data-en="Study plan">الخطة الدراسية</span>
-            <h2 data-en="Computer Science study plan">خطة برنامج علوم الحاسب</h2>
-            <p data-en="Four levels across eight semesters. Each level is split into two semesters, and the credit hours are totalled at the foot of the table.">أربعة مستويات وثمانية فصول دراسية. كل مستوى مقسّم على فصلين، والساعات المعتمدة محسوبة في آخر الجدول.</p>
+            <span class="eyebrow">Study plan</span>
+            <h2>Computer Science study plan</h2>
+            <p>Four levels across eight semesters. Each level is split into two semesters, and the credit hours are totalled at the foot of the table.</p>
           </div>
         </div>
 
         <ul class="legend">
-          <li><i class="k-core" aria-hidden="true"></i>مقرر أساسي</li>
-          <li><i class="k-elec" aria-hidden="true"></i>مقرر اختياري</li>
-          <li><i class="k-lab" aria-hidden="true"></i>عملي / مشروع</li>
+          <li><i class="k-core" aria-hidden="true"></i>Core course</li>
+          <li><i class="k-elec" aria-hidden="true"></i>Elective course</li>
+          <li><i class="k-lab" aria-hidden="true"></i>Lab / project</li>
         </ul>
 
         <div class="table-wrap">
           <table class="data">
             <caption>
-              <span data-en="Study plan — Computer Science">الخطة الدراسية — برنامج علوم الحاسب</span>
-              <span data-en="Programme length: 4 years — 8 semesters">مدة البرنامج ٤ سنوات — ٨ فصول دراسية</span>
+              <span>Study plan — Computer Science</span>
+              <span>Programme length: 4 years — 8 semesters</span>
             </caption>
             <thead>
               <tr>
-                <th rowspan="2" scope="col" data-en="Level">المستوى</th>
-                <th rowspan="2" scope="col" data-en="Semester">الفصل</th>
-                <th colspan="3" scope="colgroup" data-en="Courses">المقررات الدراسية</th>
-                <th rowspan="2" scope="col" data-en="Hours">الساعات</th>
+                <th rowspan="2" scope="col">Level</th>
+                <th rowspan="2" scope="col">Semester</th>
+                <th colspan="3" scope="colgroup">Courses</th>
+                <th rowspan="2" scope="col">Hours</th>
               </tr>
               <tr>
-                <th scope="col" class="col-code" data-en="Code">الكود</th>
-                <th scope="col" data-en="Course name">اسم المقرر</th>
-                <th scope="col" class="col-type" data-en="Type">النوع</th>
+                <th scope="col" class="col-code">Code</th>
+                <th scope="col">Course name</th>
+                <th scope="col" class="col-type">Type</th>
               </tr>
             </thead>
             <tbody>
-            <tr><th rowspan="8" scope="rowgroup" class="level-cell" data-en="Level 1">المستوى الأول</th><td rowspan="4" class="sem-cell" data-en="Semester 1">الفصل الأول</td><td class="col-code"><code>CS101</code></td><td data-en="Introduction to Programming">مقدمة في البرمجة</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>CS102</code></td><td data-en="Computer &amp; Internet Skills">مهارات الحاسب والإنترنت</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="2" data-en="2">٢</td></tr>
-            <tr><td class="col-code"><code>MA101</code></td><td data-en="Discrete Mathematics">الرياضيات المتقطعة</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>EN101</code></td><td data-en="Academic English">اللغة الإنجليزية الأكاديمية</td><td class="col-type"><span class="chip chip--uni" data-en="University requirement">متطلب جامعي</span></td><td class="num" data-sort="2" data-en="2">٢</td></tr>
-            <tr><td rowspan="4" class="sem-cell" data-en="Semester 2">الفصل الثاني</td><td class="col-code"><code>CS111</code></td><td data-en="Object-Oriented Programming">البرمجة الشيئية</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>CS112</code></td><td data-en="Data Structures">هياكل البيانات</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>MA102</code></td><td data-en="Linear Algebra">الجبر الخطي</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>ST101</code></td><td data-en="Statistics &amp; Probability">الإحصاء والاحتمالات</td><td class="col-type"><span class="chip chip--uni" data-en="University requirement">متطلب جامعي</span></td><td class="num" data-sort="2" data-en="2">٢</td></tr>
-            <tr><th rowspan="8" scope="rowgroup" class="level-cell" data-en="Level 2">المستوى الثاني</th><td rowspan="4" class="sem-cell" data-en="Semester 1">الفصل الأول</td><td class="col-code"><code>CS201</code></td><td data-en="Database Systems">قواعد البيانات</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>CS202</code></td><td data-en="Computer Organization">تنظيم الحاسبات</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>SE201</code></td><td data-en="Systems Analysis &amp; Design">تحليل وتصميم النظم</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>HU201</code></td><td data-en="Entrepreneurship">ريادة الأعمال</td><td class="col-type"><span class="chip chip--uni" data-en="University requirement">متطلب جامعي</span></td><td class="num" data-sort="2" data-en="2">٢</td></tr>
-            <tr><td rowspan="4" class="sem-cell" data-en="Semester 2">الفصل الثاني</td><td class="col-code"><code>CS211</code></td><td data-en="Computer Networks">شبكات الحاسب</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>CS212</code></td><td data-en="Algorithms Analysis">تحليل الخوارزميات</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>SE211</code></td><td data-en="Software Engineering">هندسة البرمجيات</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>CS213</code></td><td data-en="Database Lab">مختبر قواعد البيانات</td><td class="col-type"><span class="chip chip--lab" data-en="Lab / project">عملي / مشروع</span></td><td class="num" data-sort="1" data-en="1">١</td></tr>
-            <tr><th rowspan="8" scope="rowgroup" class="level-cell" data-en="Level 3">المستوى الثالث</th><td rowspan="4" class="sem-cell" data-en="Semester 1">الفصل الأول</td><td class="col-code"><code>CS301</code></td><td data-en="Operating Systems">نظم التشغيل</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>CS302</code></td><td data-en="Artificial Intelligence">الذكاء الاصطناعي</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>SE301</code></td><td data-en="Web Development">تطوير الويب</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>CS303</code></td><td data-en="Information Security">أمن المعلومات</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td rowspan="4" class="sem-cell" data-en="Semester 2">الفصل الثاني</td><td class="col-code"><code>CS311</code></td><td data-en="Cloud Computing">الحوسبة السحابية</td><td class="col-type"><span class="chip chip--elec" data-en="Elective">مقرر اختياري</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>CS312</code></td><td data-en="Machine Learning">تعلّم الآلة</td><td class="col-type"><span class="chip chip--elec" data-en="Elective">مقرر اختياري</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>SE311</code></td><td data-en="Software Testing">اختبار البرمجيات</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="2" data-en="2">٢</td></tr>
-            <tr><td class="col-code"><code>CS313</code></td><td data-en="Junior Project">مشروع المستوى الثالث</td><td class="col-type"><span class="chip chip--lab" data-en="Lab / project">عملي / مشروع</span></td><td class="num" data-sort="2" data-en="2">٢</td></tr>
-            <tr><th rowspan="8" scope="rowgroup" class="level-cell" data-en="Level 4">المستوى الرابع</th><td rowspan="4" class="sem-cell" data-en="Semester 1">الفصل الأول</td><td class="col-code"><code>CS401</code></td><td data-en="Distributed Systems">الأنظمة الموزعة</td><td class="col-type"><span class="chip chip--core" data-en="Core">مقرر أساسي</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>CS402</code></td><td data-en="Data Mining">استخراج البيانات</td><td class="col-type"><span class="chip chip--elec" data-en="Elective">مقرر اختياري</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>CS403</code></td><td data-en="Advanced Cybersecurity">الأمن السيبراني المتقدم</td><td class="col-type"><span class="chip chip--elec" data-en="Elective">مقرر اختياري</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>CS404</code></td><td data-en="Research Methods">مقدمة في البحث العلمي</td><td class="col-type"><span class="chip chip--uni" data-en="University requirement">متطلب جامعي</span></td><td class="num" data-sort="2" data-en="2">٢</td></tr>
-            <tr><td rowspan="4" class="sem-cell" data-en="Semester 2">الفصل الثاني</td><td class="col-code"><code>CS411</code></td><td data-en="Graduation Project I">مشروع التخرج ١</td><td class="col-type"><span class="chip chip--lab" data-en="Lab / project">عملي / مشروع</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>CS412</code></td><td data-en="Mobile Computing">حوسبة الأجهزة المتنقلة</td><td class="col-type"><span class="chip chip--elec" data-en="Elective">مقرر اختياري</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>CS413</code></td><td data-en="Graduation Project II">مشروع التخرج ٢</td><td class="col-type"><span class="chip chip--lab" data-en="Lab / project">عملي / مشروع</span></td><td class="num" data-sort="3" data-en="3">٣</td></tr>
-            <tr><td class="col-code"><code>CS414</code></td><td data-en="Field Training">تدريب ميداني</td><td class="col-type"><span class="chip chip--lab" data-en="Lab / project">عملي / مشروع</span></td><td class="num" data-sort="0" data-en="0">٠</td></tr>
+            <tr><th rowspan="8" scope="rowgroup" class="level-cell">Level 1</th><td rowspan="4" class="sem-cell">Semester 1</td><td class="col-code"><code>CS101</code></td><td>Introduction to Programming</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>CS102</code></td><td>Computer &amp; Internet Skills</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">2</td></tr>
+            <tr><td class="col-code"><code>MA101</code></td><td>Discrete Mathematics</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>EN101</code></td><td>Academic English</td><td class="col-type"><span class="chip chip--uni">University requirement</span></td><td class="num">2</td></tr>
+            <tr><td rowspan="4" class="sem-cell">Semester 2</td><td class="col-code"><code>CS111</code></td><td>Object-Oriented Programming</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>CS112</code></td><td>Data Structures</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>MA102</code></td><td>Linear Algebra</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>ST101</code></td><td>Statistics &amp; Probability</td><td class="col-type"><span class="chip chip--uni">University requirement</span></td><td class="num">2</td></tr>
+            <tr><th rowspan="8" scope="rowgroup" class="level-cell">Level 2</th><td rowspan="4" class="sem-cell">Semester 1</td><td class="col-code"><code>CS201</code></td><td>Database Systems</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>CS202</code></td><td>Computer Organization</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>SE201</code></td><td>Systems Analysis &amp; Design</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>HU201</code></td><td>Entrepreneurship</td><td class="col-type"><span class="chip chip--uni">University requirement</span></td><td class="num">2</td></tr>
+            <tr><td rowspan="4" class="sem-cell">Semester 2</td><td class="col-code"><code>CS211</code></td><td>Computer Networks</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>CS212</code></td><td>Algorithms Analysis</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>SE211</code></td><td>Software Engineering</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>CS213</code></td><td>Database Lab</td><td class="col-type"><span class="chip chip--lab">Lab / project</span></td><td class="num">1</td></tr>
+            <tr><th rowspan="8" scope="rowgroup" class="level-cell">Level 3</th><td rowspan="4" class="sem-cell">Semester 1</td><td class="col-code"><code>CS301</code></td><td>Operating Systems</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>CS302</code></td><td>Artificial Intelligence</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>SE301</code></td><td>Web Development</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>CS303</code></td><td>Information Security</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">3</td></tr>
+            <tr><td rowspan="4" class="sem-cell">Semester 2</td><td class="col-code"><code>CS311</code></td><td>Cloud Computing</td><td class="col-type"><span class="chip chip--elec">Elective</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>CS312</code></td><td>Machine Learning</td><td class="col-type"><span class="chip chip--elec">Elective</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>SE311</code></td><td>Software Testing</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">2</td></tr>
+            <tr><td class="col-code"><code>CS313</code></td><td>Junior Project</td><td class="col-type"><span class="chip chip--lab">Lab / project</span></td><td class="num">2</td></tr>
+            <tr><th rowspan="8" scope="rowgroup" class="level-cell">Level 4</th><td rowspan="4" class="sem-cell">Semester 1</td><td class="col-code"><code>CS401</code></td><td>Distributed Systems</td><td class="col-type"><span class="chip chip--core">Core</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>CS402</code></td><td>Data Mining</td><td class="col-type"><span class="chip chip--elec">Elective</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>CS403</code></td><td>Advanced Cybersecurity</td><td class="col-type"><span class="chip chip--elec">Elective</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>CS404</code></td><td>Research Methods</td><td class="col-type"><span class="chip chip--uni">University requirement</span></td><td class="num">2</td></tr>
+            <tr><td rowspan="4" class="sem-cell">Semester 2</td><td class="col-code"><code>CS411</code></td><td>Graduation Project I</td><td class="col-type"><span class="chip chip--lab">Lab / project</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>CS412</code></td><td>Mobile Computing</td><td class="col-type"><span class="chip chip--elec">Elective</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>CS413</code></td><td>Graduation Project II</td><td class="col-type"><span class="chip chip--lab">Lab / project</span></td><td class="num">3</td></tr>
+            <tr><td class="col-code"><code>CS414</code></td><td>Field Training</td><td class="col-type"><span class="chip chip--lab">Lab / project</span></td><td class="num">0</td></tr>
             </tbody>
             <tfoot>
               <tr>
-                <td colspan="5" data-en="Total credit hours">إجمالي الساعات المعتمدة</td>
-                <td class="num" data-sort="84" data-en="84">٨٤</td>
+                <td colspan="5">Total credit hours</td>
+                <td class="num">84</td>
               </tr>
             </tfoot>
           </table>
         </div>
-        <p class="scroll-hint" data-en="Scroll the table sideways to see the remaining columns.">اسحب الجدول أفقيًا لرؤية باقي الأعمدة.</p>
-        <p class="table-note" data-en="Click a column header on a sortable table to sort the rows ascending or descending.">اضغط على رأس العمود في الجداول القابلة للترتيب لترتيب الصفوف تصاعديًا أو تنازليًا.</p>
+        <p class="scroll-hint">Scroll the table sideways to see the remaining columns.</p>
+        <p class="table-note">Click a column header on a sortable table to sort the rows ascending or descending.</p>
       </div>
 
       <div class="plan-block">
         <div class="plan-block__head reveal">
           <div>
-            <span class="eyebrow" data-en="Comparison">مقارنة</span>
-            <h2 data-en="The four programs side by side">مقارنة بين البرامج الأربعة</h2>
-            <p data-en="Same number of years, with a small difference in credit hours and language of instruction.">نفس عدد سنوات الدراسة، وفرق بسيط في الساعات المعتمدة ولغة الدراسة.</p>
+            <span class="eyebrow">Comparison</span>
+            <h2>The four programs side by side</h2>
+            <p>Same number of years, with a small difference in credit hours and language of instruction.</p>
           </div>
         </div>
 
         <div class="table-wrap">
-          <table class="data" data-sortable>
+          <table class="data">
             <caption>
-              <span data-en="Programs and credit hours">البرامج والساعات المعتمدة</span>
+              <span>Programs and credit hours</span>
             </caption>
             <thead>
               <tr>
-                <th scope="col" data-en="Program">البرنامج</th>
-                <th scope="col" data-en="Years">سنوات الدراسة</th>
-                <th scope="col" data-en="Credit hours">الساعات المعتمدة</th>
-                <th scope="col" data-en="Language">لغة الدراسة</th>
-                <th scope="col" data-en="Degree">الدرجة</th>
+                <th scope="col">Program</th>
+                <th scope="col">Years</th>
+                <th scope="col">Credit hours</th>
+                <th scope="col">Language</th>
+                <th scope="col">Degree</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td data-en="Computer Science">علوم الحاسب</td>
-                <td class="num" data-sort="4" data-en="4">٤</td>
-                <td class="num" data-sort="132" data-en="132">١٣٢</td>
-                <td data-en="Arabic &amp; English">العربية والإنجليزية</td>
-                <td data-en="BSc in Computer Science">بكالوريوس علوم الحاسب</td>
+                <td>Computer Science</td>
+                <td class="num">4</td>
+                <td class="num">132</td>
+                <td>Arabic &amp; English</td>
+                <td>BSc in Computer Science</td>
               </tr>
 
               <tr>
-                <td data-en="Software Engineering">هندسة البرمجيات</td>
-                <td class="num" data-sort="4" data-en="4">٤</td>
-                <td class="num" data-sort="136" data-en="136">١٣٦</td>
-                <td data-en="English">الإنجليزية</td>
-                <td data-en="BSc in Software Engineering">بكالوريوس هندسة البرمجيات</td>
+                <td>Software Engineering</td>
+                <td class="num">4</td>
+                <td class="num">136</td>
+                <td>English</td>
+                <td>BSc in Software Engineering</td>
               </tr>
 
               <tr>
-                <td data-en="Information Systems">نظم المعلومات</td>
-                <td class="num" data-sort="4" data-en="4">٤</td>
-                <td class="num" data-sort="132" data-en="132">١٣٢</td>
-                <td data-en="Arabic &amp; English">العربية والإنجليزية</td>
-                <td data-en="BSc in Information Systems">بكالوريوس نظم المعلومات</td>
+                <td>Information Systems</td>
+                <td class="num">4</td>
+                <td class="num">132</td>
+                <td>Arabic &amp; English</td>
+                <td>BSc in Information Systems</td>
               </tr>
 
               <tr>
-                <td data-en="Cybersecurity">الأمن السيبراني</td>
-                <td class="num" data-sort="4" data-en="4">٤</td>
-                <td class="num" data-sort="138" data-en="138">١٣٨</td>
-                <td data-en="English">الإنجليزية</td>
-                <td data-en="BSc in Cybersecurity">بكالوريوس الأمن السيبراني</td>
+                <td>Cybersecurity</td>
+                <td class="num">4</td>
+                <td class="num">138</td>
+                <td>English</td>
+                <td>BSc in Cybersecurity</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p class="scroll-hint" data-en="Scroll the table sideways to see the remaining columns.">اسحب الجدول أفقيًا لرؤية باقي الأعمدة.</p>
+        <p class="scroll-hint">Scroll the table sideways to see the remaining columns.</p>
       </div>
 
       <div class="plan-block">
         <div class="plan-block__head reveal">
           <div>
-            <span class="eyebrow" data-en="Exams">الامتحانات</span>
-            <h2 data-en="Final exam timetable">جدول امتحانات نهاية الفصل</h2>
-            <p data-en="Exam dates for the second and third levels, ordered by date and hall.">مواعيد امتحانات المستويين الثالث والثاني، مرتبة بالتاريخ والقاعة.</p>
+            <span class="eyebrow">Exams</span>
+            <h2>Final exam timetable</h2>
+            <p>Exam dates for the second and third levels, ordered by date and hall.</p>
           </div>
         </div>
 
         <div class="table-wrap">
-          <table class="data" data-sortable>
+          <table class="data">
             <caption>
-              <span data-en="First semester 2026/2027">الفصل الدراسي الأول ٢٠٢٦/٢٠٢٧</span>
-              <span data-en="Arrive 30 minutes before the exam starts and bring your student ID.">الحضور قبل بداية الامتحان بنصف ساعة — اصطحب الكارنيه.</span>
+              <span>First semester 2026/2027</span>
+              <span>Arrive 30 minutes before the exam starts and bring your student ID.</span>
             </caption>
             <thead>
               <tr>
-                <th scope="col" class="col-code" data-en="Code">الكود</th>
-                <th scope="col" data-en="Course">المقرر</th>
-                <th scope="col" data-en="Date">التاريخ</th>
-                <th scope="col" data-en="Time">الوقت</th>
-                <th scope="col" data-en="Hall">القاعة</th>
+                <th scope="col" class="col-code">Code</th>
+                <th scope="col">Course</th>
+                <th scope="col">Date</th>
+                <th scope="col">Time</th>
+                <th scope="col">Hall</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td><code>CS301</code></td>
-                <td data-en="Operating Systems">نظم التشغيل</td>
-                <td data-en="11 Jan 2027">١١ يناير ٢٠٢٧</td>
-                <td data-en="9:00 AM">٩:٠٠ ص</td>
-                <td data-en="Hall A1">قاعة A1</td>
+                <td>Operating Systems</td>
+                <td>11 Jan 2027</td>
+                <td>9:00 AM</td>
+                <td>Hall A1</td>
               </tr>
 
               <tr>
                 <td><code>CS302</code></td>
-                <td data-en="Artificial Intelligence">الذكاء الاصطناعي</td>
-                <td data-en="13 Jan 2027">١٣ يناير ٢٠٢٧</td>
-                <td data-en="11:30 AM">١١:٣٠ ص</td>
-                <td data-en="Hall A2">قاعة A2</td>
+                <td>Artificial Intelligence</td>
+                <td>13 Jan 2027</td>
+                <td>11:30 AM</td>
+                <td>Hall A2</td>
               </tr>
 
               <tr>
                 <td><code>SE301</code></td>
-                <td data-en="Web Development">تطوير الويب</td>
-                <td data-en="15 Jan 2027">١٥ يناير ٢٠٢٧</td>
-                <td data-en="9:00 AM">٩:٠٠ ص</td>
-                <td data-en="Lab 3">معمل ٣</td>
+                <td>Web Development</td>
+                <td>15 Jan 2027</td>
+                <td>9:00 AM</td>
+                <td>Lab 3</td>
               </tr>
 
               <tr>
                 <td><code>CS211</code></td>
-                <td data-en="Computer Networks">شبكات الحاسب</td>
-                <td data-en="17 Jan 2027">١٧ يناير ٢٠٢٧</td>
-                <td data-en="1:00 PM">١:٠٠ م</td>
-                <td data-en="Hall B1">قاعة B1</td>
+                <td>Computer Networks</td>
+                <td>17 Jan 2027</td>
+                <td>1:00 PM</td>
+                <td>Hall B1</td>
               </tr>
 
               <tr>
                 <td><code>CS201</code></td>
-                <td data-en="Database Systems">قواعد البيانات</td>
-                <td data-en="19 Jan 2027">١٩ يناير ٢٠٢٧</td>
-                <td data-en="9:00 AM">٩:٠٠ ص</td>
-                <td data-en="Hall B2">قاعة B2</td>
+                <td>Database Systems</td>
+                <td>19 Jan 2027</td>
+                <td>9:00 AM</td>
+                <td>Hall B2</td>
               </tr>
 
               <tr>
                 <td><code>MA101</code></td>
-                <td data-en="Discrete Mathematics">الرياضيات المتقطعة</td>
-                <td data-en="21 Jan 2027">٢١ يناير ٢٠٢٧</td>
-                <td data-en="11:30 AM">١١:٣٠ ص</td>
-                <td data-en="Hall C1">قاعة C1</td>
+                <td>Discrete Mathematics</td>
+                <td>21 Jan 2027</td>
+                <td>11:30 AM</td>
+                <td>Hall C1</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p class="scroll-hint" data-en="Scroll the table sideways to see the remaining columns.">اسحب الجدول أفقيًا لرؤية باقي الأعمدة.</p>
-        <p class="table-note" data-en="Every table on this page shows demonstration data.">البيانات المعروضة في كل الجداول للعرض فقط.</p>
+        <p class="scroll-hint">Scroll the table sideways to see the remaining columns.</p>
+        <p class="table-note">Every table on this page shows demonstration data.</p>
       </div>
 
     </div>
@@ -348,25 +349,25 @@
             </svg>
           </span>
           <span class="brand__text">
-            <span class="brand__name" data-en="Faculty of Computing &amp; IT">كلية الحاسبات وتكنولوجيا المعلومات</span>
-            <span class="brand__sub" data-en="Sinai University — Arish">جامعة سيناء — فرع العريش</span>
+            <span class="brand__name">Faculty of Computing &amp; IT</span>
+            <span class="brand__sub">Sinai University — Arish</span>
           </span>
         </div>
-        <p class="footer-about" data-en="Web Technology course project: a three-page site built with HTML, CSS and JavaScript. All data shown is for demonstration only.">مشروع مادة تقنيات الويب: موقع من ثلاث صفحات مبني بـ HTML و CSS و JavaScript، وكل البيانات المعروضة عليه للعرض فقط.</p>
+        <p class="footer-about">Web Technology course project: a three-page site built with HTML and CSS only. All data shown is for demonstration only.</p>
       </div>
 
       <div class="footer-col">
-        <h3 data-en="Quick links">روابط سريعة</h3>
+        <h3>Quick links</h3>
         <ul>
-          <li><a href="index.html" data-en="Home">الرئيسية</a></li>
-          <li><a href="programs.html" data-en="Programs &amp; study plans">البرامج والخطط الدراسية</a></li>
-          <li><a href="faculty.html" data-en="Faculty members">هيئة التدريس</a></li>
-          <li><a href="faculty.html#contact" data-en="Contact us">تواصل معانا</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="programs.html">Programs &amp; study plans</a></li>
+          <li><a href="faculty.html">Faculty members</a></li>
+          <li><a href="faculty.html#contact">Contact us</a></li>
         </ul>
       </div>
 
       <div class="footer-col">
-        <h3 data-en="Built by">إعداد الطلاب</h3>
+        <h3>Built by</h3>
         <ul>
           <li>Noureldin Negm</li>
           <li>Mohamed Reda</li>
@@ -376,11 +377,10 @@
     </div>
 
     <div class="footer-bottom">
-      <span data-en="© 2026 Faculty of Computing and Information Technology — Sinai University, Arish">© 2026 كلية الحاسبات وتكنولوجيا المعلومات — جامعة سيناء، فرع العريش</span>
-      <span data-en="Student project — Web Technology course">مشروع طلابي — مادة تقنيات الويب</span>
+      <span>© 2026 Faculty of Computing and Information Technology — Sinai University, Arish</span>
+      <span>Student project — Web Technology course</span>
     </div>
   </div>
 </footer>
-<script src="js/main.js"></script>
 </body>
 </html>

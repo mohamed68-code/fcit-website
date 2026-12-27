@@ -17,7 +17,7 @@
 }
 .mail-link:hover { border-bottom-color: currentColor; }
 .mail-link:visited { color: #7b3fd4; }
-[data-theme="dark"] .mail-link:visited { color: #c4a2ff; }
+html:has(#theme-toggle:checked) .mail-link:visited { color: #c4a2ff; }
 
 /* Contact layout */
 .contact-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(24px, 4vw, 44px); align-items: start; }
@@ -57,9 +57,14 @@
   box-shadow: 0 0 0 4px var(--accent-soft);
 }
 .field .hint { font-size: .78rem; color: var(--muted); }
-.field .error { font-size: .8rem; color: #e5484d; display: none; }
-.field.is-invalid input, .field.is-invalid select, .field.is-invalid textarea { border-color: #e5484d; }
-.field.is-invalid .error { display: block; }
+.field .error { font-size: .8rem; font-weight: 600; color: #e5484d; display: none; }
+/* validation feedback with :user-invalid, no JavaScript */
+.field:has(input:user-invalid) .error,
+.field:has(select:user-invalid) .error,
+.field:has(textarea:user-invalid) .error { display: block; }
+.field:has(input:user-invalid) input,
+.field:has(select:user-invalid) select,
+.field:has(textarea:user-invalid) textarea { border-color: #e5484d; background: color-mix(in srgb, #e5484d 5%, var(--bg)); }
 
 .radio-row { display: flex; flex-wrap: wrap; gap: 8px; }
 .radio-row label {
@@ -69,6 +74,7 @@
   padding: 9px 16px;
   font-size: .88rem;
   font-weight: 500;
+  white-space: nowrap;
   cursor: pointer;
   transition: border-color .2s, background-color .2s;
 }
@@ -76,7 +82,7 @@
 .radio-row label:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 700; }
 
 .check-row { display: flex; align-items: flex-start; gap: 10px; font-size: .88rem; color: var(--muted); }
-.check-row input { accent-color: var(--accent); margin-top: 4px; }
+.check-row input { accent-color: var(--accent); margin-top: 4px; width: auto; flex: 0 0 auto; }
 
 .form-actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 6px; }
 .form-status {
@@ -87,10 +93,9 @@
   font-size: .9rem;
   font-weight: 600;
 }
-.form-status.is-ok { display: block; background: rgba(34, 197, 94, .12); color: #16803c; border: 1px solid rgba(34, 197, 94, .35); }
-.form-status.is-err { display: block; background: rgba(229, 72, 77, .1); color: #c02a2f; border: 1px solid rgba(229, 72, 77, .3); }
-[data-theme="dark"] .form-status.is-ok { color: #4ade80; }
-[data-theme="dark"] .form-status.is-err { color: #ff8a8d; }
+.form-status.is-ok { background: rgba(34, 197, 94, .12); color: #16803c; border: 1px solid rgba(34, 197, 94, .35); }
+.form-status:target { display: block; }
+html:has(#theme-toggle:checked) .form-status.is-ok { color: #4ade80; }
 
 /* Contact side */
 .info-stack { display: grid; gap: 16px; }

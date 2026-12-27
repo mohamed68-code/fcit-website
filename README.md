@@ -1,11 +1,11 @@
 # Faculty of Computing & Information Technology — website
 
-A three-page front-end project (HTML, CSS and plain JavaScript) built for a Web Technology course presentation.
+A three-page front-end project in HTML and CSS only: no JavaScript, no frameworks, no build step.
 
 - index.html — home: hero, key numbers, departments, semester calendar table, news
 - programs.html — study plan with colspan / rowspan, program comparison, exam timetable
-- faculty.html — faculty table and a contact form with client-side validation
+- faculty.html — faculty table and a contact form validated with HTML attributes and CSS
 
-Arabic (RTL) by default with an English toggle, light/dark theme, sortable tables, responsive layout, self-hosted fonts, no frameworks and no build step. Open index.html directly.
+English, left to right. Light and dark theme, an animated page load and a mobile menu, all done in CSS (hidden checkboxes and `:has()`). Self-hosted fonts. Open index.html directly.
 
-Built by Noureldin Negm, Mohamed Reda and Mohamed Esam. All data shown is for demonstration only.
+Built by Noureldin Negm, Mohamed Reda and Mohamed Esam. All names, dates and figures are fictional examples for demonstration.
