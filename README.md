@@ -8,4 +8,4 @@ A three-page front-end project in HTML and CSS only: no JavaScript, no framework
 
 English, left to right, one fixed light theme. An animated page load and a mobile menu, both done in CSS (a hidden checkbox and `:has()`). Self-hosted fonts. Open index.html directly.
 
-Built by Noureldin Negm, Mohamed Reda and Mohamed Esam. All names, dates and figures are fictional examples for demonstration.
+Built by Noureldin Negm, Mohamed Reda, Mohamed Esam and Mahmoud Eldamaty. Faculty names, dates and figures are fictional examples for demonstration.
