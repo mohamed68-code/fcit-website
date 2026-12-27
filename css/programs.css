@@ -1,0 +1,49 @@
+/* Programs & study plans page */
+
+/* Program summary cards */
+.program-cards { grid-template-columns: repeat(4, 1fr); }
+.program-card { padding: 22px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); }
+.program-card h3 { font-size: 1rem; margin-bottom: 6px; }
+.program-card p { font-size: .86rem; color: var(--muted); }
+.program-card__meta { display: flex; gap: 14px; margin-top: 14px; font-size: .8rem; color: var(--muted); flex-wrap: wrap; }
+.program-card__meta b { color: var(--ink); font-weight: 700; }
+
+/* Table section */
+.plan-block + .plan-block { margin-top: clamp(36px, 4vw, 52px); }
+.plan-block__head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; }
+.plan-block__head h2 { font-size: clamp(1.3rem, 2.6vw, 1.8rem); }
+.plan-block__head p { color: var(--muted); font-size: .94rem; margin-top: 6px; max-width: 60ch; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.legend li {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: 999px; padding: 6px 14px;
+  font-size: .82rem; color: var(--muted);
+}
+.legend i { width: 9px; height: 9px; border-radius: 3px; display: inline-block; }
+.legend .k-core { background: var(--accent); }
+.legend .k-elec { background: var(--gold); }
+.legend .k-lab { background: #22c55e; }
+
+.chip { font-size: .74rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+.chip--core { background: var(--accent-soft); color: var(--accent); }
+.chip--elec { background: rgba(242, 169, 59, .16); color: #b8761a; }
+[data-theme="dark"] .chip--elec { color: var(--gold); }
+.chip--lab { background: rgba(34, 197, 94, .14); color: #16803c; }
+[data-theme="dark"] .chip--lab { color: #4ade80; }
+
+/* Small tables */
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
+
+@media (max-width: 980px) {
+  .program-cards { grid-template-columns: repeat(2, 1fr); }
+  .two-col { grid-template-columns: 1fr; }
+  .page-hero::after { width: 60%; opacity: .14; }
+}
+@media (max-width: 560px) {
+  .program-cards { grid-template-columns: 1fr; }
+  .page-hero::after { display: none; }
+}
+
+.chip--uni { background: var(--surface-2); color: var(--muted); }
