@@ -1,0 +1,49 @@
+/* Campus life page */
+
+.tour-grid { display: grid; grid-template-columns: 1.35fr .65fr; gap: clamp(22px, 3.5vw, 40px); align-items: start; }
+.tour-aside { display: grid; gap: 14px; }
+.tour-fact {
+  padding: 18px 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+.tour-fact b { display: block; font-size: 1.35rem; line-height: 1.2; color: var(--accent); }
+.tour-fact span { font-size: .84rem; color: var(--muted); }
+
+.club-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.club {
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  transition: transform .3s var(--ease), box-shadow .3s var(--ease);
+}
+.club:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+.club h3 { font-size: 1rem; margin-bottom: 6px; }
+.club p { font-size: .89rem; color: var(--muted); }
+.club .club__meta { margin-top: 12px; font-size: .8rem; color: var(--accent); font-weight: 700; }
+
+/* A day in the life */
+.day { display: grid; gap: 0; }
+.day li {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 18px;
+  padding: 16px 0;
+  border-bottom: 1px dashed var(--line);
+}
+.day li:last-child { border-bottom: 0; }
+.day time { font-weight: 700; font-size: .88rem; color: var(--accent); font-variant-numeric: tabular-nums; }
+.day p { font-size: .92rem; color: var(--muted); }
+.day strong { display: block; color: var(--ink); font-size: .95rem; margin-bottom: 2px; }
+
+@media (max-width: 980px) {
+  .tour-grid { grid-template-columns: 1fr; }
+  .club-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 620px) {
+  .club-grid { grid-template-columns: 1fr; }
+  .day li { grid-template-columns: 1fr; gap: 4px; }
+}

@@ -1,0 +1,50 @@
+/* Admissions page */
+
+.admissions-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(24px, 4vw, 44px); align-items: start; }
+
+.doc-list { display: grid; gap: 10px; }
+.doc-list li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 14px 18px; font-size: .93rem; }
+.doc-list > li > strong { display: block; margin-bottom: 6px; }
+.doc-list ul { margin-top: 6px; padding-inline-start: 20px; list-style: circle; display: grid; gap: 4px; font-size: .88rem; color: var(--muted); }
+
+/* Fees estimator */
+.estimator {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: clamp(20px, 3vw, 30px);
+  box-shadow: var(--shadow-sm);
+}
+.estimator h3 { font-size: 1.05rem; margin-bottom: 4px; }
+.estimator > p { font-size: .9rem; color: var(--muted); margin-bottom: 18px; }
+.estimator .field { margin-bottom: 14px; }
+.estimator .field label { font-size: .84rem; }
+.estimator select, .estimator input { width: 100%; font: inherit; font-size: .93rem; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.estimate-out {
+  margin-top: 6px;
+  padding: 16px 18px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+}
+.estimate-out b { font-size: 1.5rem; display: block; line-height: 1.2; }
+.estimate-out span { font-size: .82rem; color: var(--muted); }
+.estimate-lines { margin-top: 10px; display: grid; gap: 4px; font-size: .84rem; color: var(--muted); }
+.estimate-lines div { display: flex; justify-content: space-between; gap: 12px; }
+
+/* Scholarship list */
+.scholar-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.scholar {
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  border-inline-start: 4px solid var(--gold);
+}
+.scholar h3 { font-size: .98rem; margin-bottom: 6px; }
+.scholar p { font-size: .88rem; color: var(--muted); }
+.scholar .tag { display: inline-block; margin-top: 10px; font-size: .78rem; font-weight: 700; color: var(--accent); }
+
+@media (max-width: 980px) {
+  .admissions-grid, .scholar-grid { grid-template-columns: 1fr; }
+}
